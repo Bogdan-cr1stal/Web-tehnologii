@@ -1,0 +1,13 @@
+@import url("login.css");
+
+.register-card {
+    max-width: 440px;
+}
+
+.register-field {
+    margin-bottom: 15px;
+}
+
+.register-card > p {
+    margin-bottom: 22px;
+}
